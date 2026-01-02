@@ -1,4 +1,4 @@
-# Connect
+# Connect - Backend API
 
 ## Application Database
 
@@ -13,3 +13,7 @@
 ## Recommended Tools
 
 **Recommended SQL Editor tool (Free):** [pgAdmin](https://www.pgadmin.org/download/)
+
+## Deployment
+
+This backend is configured for Railway deployment using nixpacks.toml.

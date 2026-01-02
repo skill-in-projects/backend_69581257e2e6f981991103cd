@@ -1,17 +1,17 @@
 # Nixpacks configuration for Railway - .NET/C# Backend
-# Backend files are in backend/ folder, so we cd into it for all commands
+# Backend files are at root level
 
 [phases.setup]
 nixPkgs = { dotnet = "8.0" }
 
 [phases.install]
 cmds = [
-  "cd backend && dotnet restore Backend.csproj"
+  "dotnet restore Backend.csproj"
 ]
 
 [phases.build]
 cmds = [
-  "cd backend && dotnet publish Backend.csproj -c Release -o /app/publish"
+  "dotnet publish Backend.csproj -c Release -o /app/publish"
 ]
 
 [start]
