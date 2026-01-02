@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <!-- This is a placeholder project file for Railway auto-detection -->
+  <!-- Actual backend code is in backend/ folder -->
+</Project>
